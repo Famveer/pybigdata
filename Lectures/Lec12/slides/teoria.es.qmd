@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Ajustar un modelo simple de costo a mediciones reales, y ubicar el cruce entre herramientas
-- Explicar, desde el hardware, por qué los motores columnares y vectorizados son mucho más rápidos
-- Explicar qué cambia Arrow, y cuándo las conversiones no cuestan nada
-- Separar la pregunta del tiempo de la pregunta de la memoria
-- Elegir una herramienta con un criterio razonado, y defender la elección
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Qué dicen las mediciones | 25 |
-| 2 | Por qué son rápidos: el hardware | 30 |
-| 3 | Memoria y out-of-core | 15 |
-| 4 | Apache Arrow | 15 |
-| 5 | Pandas API on Spark | 10 |
-| 6 | Cómo decidir | 15 |
-| 7 | Problema integrador | 10 |
-
 # 1. Qué dicen las mediciones
 
 ## La misma consulta, la misma máquina {.smaller}

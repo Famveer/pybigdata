@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- State the invariant of each Medallion layer, and check it with numbers
-- Design a pipeline that can be **re-run safely**: idempotence
-- Explain why Parquet compresses and skips data, with real calculations
-- Choose partition columns from their cardinality and estimate the files produced
-- Decide what to do with bad data, and measure its quality
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | Warehouse, lake and lakehouse | 10 |
-| 2 | Medallion as a set of invariants | 15 |
-| 3 | Idempotence: surviving retries | 20 |
-| 4 | Data quality as measurement | 20 |
-| 5 | Inside a Parquet file | 25 |
-| 6 | Partitioning | 20 |
-| 7 | Integrating problem | 10 |
-
 # 1. Warehouse, lake and lakehouse
 
 ## Three answers to one trade-off {.smaller}

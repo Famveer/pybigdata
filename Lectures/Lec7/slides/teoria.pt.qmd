@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## O que você poderá fazer {.smaller}
-
-- Derivar as decisões de projeto do HDFS de suas premissas, incluindo o tamanho do bloco
-- Estimar a memória do NameNode e a probabilidade de perder dados
-- Enunciar o modelo MapReduce e explicar sua tolerância a falhas e seus limites
-- Dimensionar executors em um cluster YARN
-- Explicar por que o S3 não é um sistema de arquivos, e o que quebra por isso
-
-| Bloco | Tema | Min |
-|-------|------|-----|
-| 1 | Premissas de projeto | 10 |
-| 2 | HDFS: os números por trás do projeto | 35 |
-| 3 | MapReduce: modelo, falhas, limites | 30 |
-| 4 | YARN: dividir um cluster | 15 |
-| 5 | API FileSystem e armazenamento de objetos | 15 |
-| 6 | Problema integrador | 15 |
-
 # 1. Premissas de projeto
 
 ## Um sistema é explicado por suas premissas {.smaller}

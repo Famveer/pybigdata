@@ -2,7 +2,9 @@
   Local override of just-the-docs' components/sidebar.html.
   Changes from the stock theme: the site logo/title link is dropped, and
   {% include sidebar_controls.html %} (language switcher + dark/light
-  toggle) takes its place in the header row.
+  toggle) takes its place in the header row; and site_nav is a plain
+  include, not include_cached, because the cache is shared across
+  languages and froze the nav labels in one language.
 {%- endcomment -%}
 
 <div class="side-bar">
@@ -13,7 +15,7 @@
     </button>
   </div>
 
-  {% include_cached components/site_nav.html %}
+  {% include components/site_nav.html %}
 
   {% capture nav_footer_custom %}
     {%- include nav_footer_custom.html -%}

@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to predict {.smaller}
-
-Before running a query, you should be able to work out:
-
-- how many **stages and tasks** it will create, and why
-- how much data **crosses the network**, and a lower bound on its time
-- which **join algorithm** Spark will choose, and when it cannot choose another
-- when a number of **partitions** is too low or too high
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | From code to physical plan | 20 |
-| 2 | Dependencies, stages and tasks | 20 |
-| 3 | Time model and fault tolerance | 15 |
-| 4 | Anatomy and cost of the shuffle | 20 |
-| 5 | How many partitions | 10 |
-| 6 | Join algorithms | 25 |
-| 7 | Integrating problem | 10 |
-
 # 1. From code to physical plan
 
 ## The compilation chain {.smaller}

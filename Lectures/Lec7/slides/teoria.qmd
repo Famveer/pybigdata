@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Derive HDFS's design decisions from its assumptions, including its block size
-- Estimate NameNode memory and the probability of losing data
-- State the MapReduce model and explain its fault tolerance and its limits
-- Size executors on a YARN cluster
-- Explain why S3 is not a file system, and what breaks because of that
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | Design assumptions | 10 |
-| 2 | HDFS: the numbers behind the design | 35 |
-| 3 | MapReduce: model, failures, limits | 30 |
-| 4 | YARN: allocating a cluster | 15 |
-| 5 | FileSystem API and object stores | 15 |
-| 6 | Integrating problem | 15 |
-
 # 1. Design assumptions
 
 ## A system is explained by its assumptions {.smaller}

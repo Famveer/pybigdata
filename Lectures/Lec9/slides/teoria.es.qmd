@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Explicar cómo una tabla obtiene garantías ACID solo con archivos en almacenamiento de objetos
-- Reconstruir el estado de una tabla desde su log, a mano
-- Predecir qué operaciones concurrentes entran en conflicto, y por qué
-- Estimar cuántos archivos reescribe un `MERGE`
-- Estimar cuánto gana el Z-order, y cómo se degrada con más columnas
-- Saber exactamente cuándo los datos borrados salen del disco
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Lo que Parquet puro no puede hacer | 15 |
-| 2 | El log de transacciones | 30 |
-| 3 | Control de concurrencia | 25 |
-| 4 | El costo de `UPDATE` y `MERGE` | 20 |
-| 5 | Leer menos: salto de datos y Z-order | 15 |
-| 6 | Versiones, retención y borrado | 10 |
-| 7 | Problema integrador | 5 |
-
 # 1. Lo que Parquet puro no puede hacer
 
 ## Una tabla como "una carpeta de archivos" {.smaller}

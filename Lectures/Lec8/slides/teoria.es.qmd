@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Enunciar el invariante de cada capa Medallion, y comprobarlo con números
-- Diseñar un pipeline que se pueda **reejecutar sin riesgo**: idempotencia
-- Explicar por qué Parquet comprime y salta datos, con cálculos reales
-- Elegir columnas de partición por su cardinalidad y estimar los archivos producidos
-- Decidir qué hacer con datos malos, y medir su calidad
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Warehouse, lake y lakehouse | 10 |
-| 2 | Medallion como conjunto de invariantes | 15 |
-| 3 | Idempotencia: sobrevivir a los reintentos | 20 |
-| 4 | La calidad de datos como medición | 20 |
-| 5 | Dentro de un archivo Parquet | 25 |
-| 6 | Particionado | 20 |
-| 7 | Problema integrador | 10 |
-
 # 1. Warehouse, lake y lakehouse
 
 ## Tres respuestas a un mismo compromiso {.smaller}

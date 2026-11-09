@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Distinguir el tiempo del evento del tiempo de proceso, y decir qué mide cada uno
-- Decidir si un pipeline da abasto, y calcular cuánto tarda en ponerse al día
-- Estimar el estado que una consulta con ventanas mantiene en memoria
-- Trazar un watermark a mano, y elegir su retraso
-- Decir exactamente qué requiere "exactly-once", y qué sinks lo ofrecen
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | El modelo: tabla ilimitada y dos tiempos | 20 |
-| 2 | Micro-batches y capacidad | 20 |
-| 3 | Ventanas y estado | 20 |
-| 4 | Watermarks | 25 |
-| 5 | Exactly-once, con precisión | 25 |
-| 6 | Problema integrador | 10 |
-
 # 1. El modelo: tabla ilimitada y dos tiempos
 
 ## Un stream es una tabla que solo crece {.smaller}

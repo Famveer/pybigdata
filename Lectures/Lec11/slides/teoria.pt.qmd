@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## O que você poderá fazer {.smaller}
-
-- Decidir se um problema precisa de treinamento distribuído
-- Explicar por que `fit` deve ver só dados de treino, e como um Pipeline garante isso
-- Explicar como a regressão logística é distribuída, e estimar seu custo de rede
-- Explicar por que as árvores usam histogramas, e quanto custam seus parâmetros
-- Ler uma matriz de confusão, e escolher um limiar pelos custos do negócio
-- Contar quanto custa a validação cruzada, e evitar o otimismo da seleção
-
-| Bloco | Tema | Min |
-|-------|------|-----|
-| 1 | Você precisa de ML distribuído? | 15 |
-| 2 | Pipelines e vazamento de dados | 20 |
-| 3 | Regressão logística em escala | 25 |
-| 4 | Árvores: dividir sem ordenar | 20 |
-| 5 | Avaliação e limiares | 25 |
-| 6 | Ajuste, e problema integrador | 15 |
-
 # 1. Você precisa de ML distribuído?
 
 ## Mais dados ajudam cada vez menos {.smaller}

@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Translate a DataFrame query to relational algebra and reason about its result
-- Predict what `NULL` does in filters, joins and aggregations
-- Classify an aggregation by its state, and know which ones scale
-- Choose the right window frame, and avoid its default trap
-- Bound the number of rows of a join before running it
-- Explain what lazy evaluation gains, and what it costs
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | The relational model behind the API | 15 |
-| 2 | `NULL` and three-valued logic | 20 |
-| 3 | Aggregation: which ones scale | 25 |
-| 4 | Window functions | 20 |
-| 5 | Join semantics | 20 |
-| 6 | Lazy evaluation | 10 |
-| 7 | Integrating problem | 10 |
-
 # 1. The relational model behind the API
 
 ## DataFrame, SQL and algebra are the same thing {.smaller}

@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Predict what happens when Python assigns or passes a mutable object
-- Explain why a Python loop is slow, and estimate its memory, with real numbers
-- Explain why Pandas exists, and what its model does
-- Choose types (`dtype`) that save memory, and know when `NaN` changes a type
-- Estimate an operation's complexity, and whether a dataset fits in memory
-- Avoid the classic bug of modifying a copy
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | Python's data model | 25 |
-| 2 | Why Pandas | 15 |
-| 3 | Why vectorization is faster | 25 |
-| 4 | The DataFrame: columns and types | 20 |
-| 5 | Operations and their cost | 20 |
-| 6 | Integrating problem | 15 |
-
 # 1. Python's data model
 
 ## Variables are names, not boxes {.smaller}

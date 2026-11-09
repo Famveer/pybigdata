@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Explain why Hadoop and Spark exist, and estimate when scaling out is worth it
-- Bound the gain from adding machines, with Amdahl's and Gustafson's laws
-- Say **where each line of a PySpark program runs**, and what follows from that
-- Identify the semantic differences between a Spark and a Pandas DataFrame
-- Predict the cost of schema inference and of the file format
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | Origin: why Hadoop, why Spark | 20 |
-| 2 | How much does scaling give? | 25 |
-| 3 | Architecture: where the code runs | 25 |
-| 4 | The DataFrame model | 25 |
-| 5 | Schemas and formats | 15 |
-| 6 | Integrating problem | 10 |
-
 # 1. Origin: why Hadoop, why Spark
 
 ## The problem: one machine is not enough

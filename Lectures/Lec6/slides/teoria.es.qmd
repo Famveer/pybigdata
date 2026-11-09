@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Cuantificar cuánto limita el skew a un job, con un número, antes de mirar el reloj
-- Comparar las correcciones por lo que cuesta cada una, y saber cuándo **no aplica**
-- Decidir si usar cache con una desigualdad de costos, y no por intuición
-- Explicar qué cambia AQE en ejecución, y qué no puede cambiar
-- Estimar el costo de una UDF, y saber qué pierde el optimizador con ella
-- Diagnosticar un job lento a partir de las métricas de la Spark UI
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Un modelo del skew | 20 |
-| 2 | Correcciones y sus costos | 25 |
-| 3 | Cache: cuándo compensa | 20 |
-| 4 | Adaptive Query Execution | 25 |
-| 5 | UDFs | 20 |
-| 6 | Diagnóstico desde la Spark UI | 10 |
-
 # 1. Un modelo del skew
 
 ## El skew limita el speedup, sea cual sea el clúster {.smaller}

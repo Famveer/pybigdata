@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Fit a simple cost model to real measurements, and locate the crossover between tools
-- Explain, from hardware, why columnar and vectorized engines are so much faster
-- Explain what Arrow changes, and when conversions cost nothing
-- Separate the question of time from the question of memory
-- Choose a tool by a reasoned criterion, and defend the choice
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | What the measurements say | 25 |
-| 2 | Why they are fast: the hardware | 30 |
-| 3 | Memory and out-of-core | 15 |
-| 4 | Apache Arrow | 15 |
-| 5 | Pandas API on Spark | 10 |
-| 6 | How to decide | 15 |
-| 7 | Integrating problem | 10 |
-
 # 1. What the measurements say
 
 ## Same query, same machine {.smaller}

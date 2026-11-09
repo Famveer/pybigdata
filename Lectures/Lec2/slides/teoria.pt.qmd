@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## O que você poderá fazer {.smaller}
-
-- Prever o que acontece quando Python atribui ou passa um objeto mutável
-- Explicar por que um laço Python é lento, e estimar sua memória, com números reais
-- Explicar por que o Pandas existe, e o que seu modelo faz
-- Escolher tipos (`dtype`) que economizam memória, e saber quando `NaN` muda um tipo
-- Estimar a complexidade de uma operação, e se um dataset cabe na memória
-- Evitar o erro clássico de modificar uma cópia
-
-| Bloco | Tema | Min |
-|-------|------|-----|
-| 1 | O modelo de dados do Python | 25 |
-| 2 | Por que Pandas | 15 |
-| 3 | Por que vetorizar é mais rápido | 25 |
-| 4 | O DataFrame: colunas e tipos | 20 |
-| 5 | Operações e seu custo | 20 |
-| 6 | Problema integrador | 15 |
-
 # 1. O modelo de dados do Python
 
 ## Variáveis são nomes, não caixas {.smaller}

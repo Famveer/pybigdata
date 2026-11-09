@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás predecir {.smaller}
-
-Antes de ejecutar una consulta, debes poder deducir:
-
-- cuántos **stages y tasks** creará, y por qué
-- cuántos datos **cruzan la red**, y una cota inferior de su tiempo
-- qué **algoritmo de join** elegirá Spark, y cuándo no puede elegir otro
-- cuándo un número de **particiones** es demasiado bajo o demasiado alto
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Del código al plan físico | 20 |
-| 2 | Dependencias, stages y tasks | 20 |
-| 3 | Modelo de tiempo y tolerancia a fallos | 15 |
-| 4 | Anatomía y costo del shuffle | 20 |
-| 5 | Cuántas particiones | 10 |
-| 6 | Algoritmos de join | 25 |
-| 7 | Problema integrador | 10 |
-
 # 1. Del código al plan físico
 
 ## La cadena de compilación {.smaller}

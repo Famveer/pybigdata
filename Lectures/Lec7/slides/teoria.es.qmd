@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Derivar las decisiones de diseño de HDFS de sus supuestos, incluido el tamaño de bloque
-- Estimar la memoria del NameNode y la probabilidad de perder datos
-- Enunciar el modelo MapReduce y explicar su tolerancia a fallos y sus límites
-- Dimensionar executors en un clúster YARN
-- Explicar por qué S3 no es un sistema de archivos, y qué se rompe por eso
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | Supuestos de diseño | 10 |
-| 2 | HDFS: los números detrás del diseño | 35 |
-| 3 | MapReduce: modelo, fallos, límites | 30 |
-| 4 | YARN: repartir un clúster | 15 |
-| 5 | API FileSystem y almacenes de objetos | 15 |
-| 6 | Problema integrador | 15 |
-
 # 1. Supuestos de diseño
 
 ## A un sistema lo explican sus supuestos {.smaller}

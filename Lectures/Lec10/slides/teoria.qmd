@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Distinguish event time from processing time, and say what each one measures
-- Decide whether a pipeline can keep up, and calculate how long it takes to catch up
-- Estimate the state a windowed query keeps in memory
-- Trace a watermark by hand, and choose its delay
-- Say exactly what "exactly-once" requires, and which sinks offer it
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | The model: unbounded table and two times | 20 |
-| 2 | Micro-batches and capacity | 20 |
-| 3 | Windows and state | 20 |
-| 4 | Watermarks | 25 |
-| 5 | Exactly-once, precisely | 25 |
-| 6 | Integrating problem | 10 |
-
 # 1. The model: unbounded table and two times
 
 ## A stream is a table that only grows {.smaller}

@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## Lo que podrás hacer {.smaller}
-
-- Traducir una consulta de DataFrame a álgebra relacional y razonar sobre su resultado
-- Predecir qué hace `NULL` en filtros, joins y agregaciones
-- Clasificar una agregación por su estado, y saber cuáles escalan
-- Elegir bien el marco de una ventana, y evitar la trampa de su valor por defecto
-- Acotar el número de filas de un join antes de ejecutarlo
-- Explicar qué gana la evaluación perezosa, y qué cuesta
-
-| Bloque | Tema | Min |
-|--------|------|-----|
-| 1 | El modelo relacional detrás de la API | 15 |
-| 2 | `NULL` y lógica de tres valores | 20 |
-| 3 | Agregación: cuáles escalan | 25 |
-| 4 | Funciones de ventana | 20 |
-| 5 | Semántica de los joins | 20 |
-| 6 | Evaluación perezosa | 10 |
-| 7 | Problema integrador | 10 |
-
 # 1. El modelo relacional detrás de la API
 
 ## DataFrame, SQL y álgebra son lo mismo {.smaller}

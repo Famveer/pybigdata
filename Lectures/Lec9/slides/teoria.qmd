@@ -20,25 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Explain how a table obtains ACID guarantees using only files on object storage
-- Reconstruct a table's state from its log, by hand
-- Predict which concurrent operations conflict, and why
-- Estimate how many files a `MERGE` rewrites
-- Estimate what Z-ordering gains, and how it degrades with more columns
-- Know exactly when deleted data really leaves the disk
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | What plain Parquet cannot do | 15 |
-| 2 | The transaction log | 30 |
-| 3 | Concurrency control | 25 |
-| 4 | The cost of `UPDATE` and `MERGE` | 20 |
-| 5 | Reading less: skipping and Z-order | 15 |
-| 6 | Versions, retention and deletion | 10 |
-| 7 | Integrating problem | 5 |
-
 # 1. What plain Parquet cannot do
 
 ## A table as "a folder of files" {.smaller}

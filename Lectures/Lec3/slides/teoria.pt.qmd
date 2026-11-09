@@ -20,23 +20,6 @@ format:
     allow-html: true
 ---
 
-## O que você poderá fazer {.smaller}
-
-- Explicar por que existem Hadoop e Spark, e estimar quando vale escalar horizontalmente
-- Limitar o ganho de adicionar máquinas, com as leis de Amdahl e Gustafson
-- Dizer **onde roda cada linha de um programa PySpark**, e o que decorre disso
-- Identificar as diferenças semânticas entre um DataFrame do Spark e um do Pandas
-- Prever o custo da inferência de schema e do formato de arquivo
-
-| Bloco | Tema | Min |
-|-------|------|-----|
-| 1 | Origem: por que Hadoop, por que Spark | 20 |
-| 2 | Quanto dá escalar? | 25 |
-| 3 | Arquitetura: onde o código roda | 25 |
-| 4 | O modelo de DataFrame | 25 |
-| 5 | Schemas e formatos | 15 |
-| 6 | Problema integrador | 10 |
-
 # 1. Origem: por que Hadoop, por que Spark
 
 ## O problema: uma máquina não basta

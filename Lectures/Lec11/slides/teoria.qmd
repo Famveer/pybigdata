@@ -20,24 +20,6 @@ format:
     allow-html: true
 ---
 
-## What you will be able to do {.smaller}
-
-- Decide whether a problem needs distributed training at all
-- Explain why `fit` must see only training data, and how a Pipeline guarantees it
-- Explain how logistic regression is distributed, and estimate its network cost
-- Explain why trees use histograms, and what their parameters cost
-- Read a confusion matrix, and choose a threshold from business costs
-- Count what cross-validation costs, and avoid the optimism of selection
-
-| Block | Topic | Min |
-|-------|-------|-----|
-| 1 | Do you need distributed ML? | 15 |
-| 2 | Pipelines and data leakage | 20 |
-| 3 | Logistic regression at scale | 25 |
-| 4 | Trees: splitting without sorting | 20 |
-| 5 | Evaluation and thresholds | 25 |
-| 6 | Tuning, and integrating problem | 15 |
-
 # 1. Do you need distributed ML?
 
 ## More data helps less and less {.smaller}

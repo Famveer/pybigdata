@@ -142,63 +142,6 @@ Felipe A. Moreno-Vera
 </div>
 
 </section>
-<section id="what-you-will-be-able-to-do" class="slide level2 smaller">
-<h2>What you will be able to do</h2>
-<ul>
-<li>Explain how a table obtains ACID guarantees using only files on object storage</li>
-<li>Reconstruct a table’s state from its log, by hand</li>
-<li>Predict which concurrent operations conflict, and why</li>
-<li>Estimate how many files a <code>MERGE</code> rewrites</li>
-<li>Estimate what Z-ordering gains, and how it degrades with more columns</li>
-<li>Know exactly when deleted data really leaves the disk</li>
-</ul>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th>Block</th>
-<th>Topic</th>
-<th>Min</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td>What plain Parquet cannot do</td>
-<td>15</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td>The transaction log</td>
-<td>30</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td>Concurrency control</td>
-<td>25</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td>The cost of <code>UPDATE</code> and <code>MERGE</code></td>
-<td>20</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td>Reading less: skipping and Z-order</td>
-<td>15</td>
-</tr>
-<tr class="even">
-<td>6</td>
-<td>Versions, retention and deletion</td>
-<td>10</td>
-</tr>
-<tr class="odd">
-<td>7</td>
-<td>Integrating problem</td>
-<td>5</td>
-</tr>
-</tbody>
-</table>
-</section>
 <section>
 <section id="what-plain-parquet-cannot-do" class="title-slide slide level1 center">
 <h1>1. What plain Parquet cannot do</h1>
